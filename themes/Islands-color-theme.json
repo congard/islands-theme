@@ -83,10 +83,12 @@
         "editorBracketHighlight.foreground5": "#bcbec4",
         "editorBracketHighlight.foreground6": "#bcbec4",
         "editorBracketHighlight.unexpectedBracket.foreground": "#f75464",
-        "editorInlayHint.background": "#393b40",
-        "editorInlayHint.foreground": "#868a91",
-        "editorInlayHint.typeForeground": "#858a94",
-        "editorInlayHint.parameterForeground": "#858a94",
+        "editorInlayHint.background": "#2b2c30",
+        "editorInlayHint.foreground": "#767a84",
+        "editorInlayHint.typeBackground": "#2b2c30",
+        "editorInlayHint.typeForeground": "#767a84",
+        "editorInlayHint.parameterBackground": "#2b2c30",
+        "editorInlayHint.parameterForeground": "#767a84",
         "editor.wordHighlightBackground": "#373b3988",
         "editor.wordHighlightStrongBackground": "#402f3388",
         "editor.wordHighlightTextBackground": "#373b3988",
@@ -571,6 +573,16 @@
             }
         },
         {
+            "name": "Go Properties",
+            "scope": [
+                "variable.other.property.go",
+                "variable.other.object.property.go"
+            ],
+            "settings": {
+                "foreground": "#bcbec4"
+            }
+        },
+        {
             "name": "Operators",
             "scope": [
                 "keyword.operator",
@@ -783,6 +795,7 @@
             "fontStyle": "italic"
         },
         "property": "#c77dbb",
+        "property:go": "#bcbec4",
         "function": "#b09d79",
         "function.declaration": "#56a8f5",
         "function.definition": "#56a8f5",
